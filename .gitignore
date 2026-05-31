@@ -1,0 +1,23 @@
+# IDE
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+
+# Data cache (large binary files, regenerated on first run)
+data_cache/
+
+# Logs
+*.log
+
+# Environment
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
